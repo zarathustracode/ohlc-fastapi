@@ -1,0 +1,16 @@
+# Python-specific ignores
+__pycache__/
+*.pyc
+
+# Environment-specific ignores
+venv/
+.vscode/
+__init__.py
+
+dataEnv/
+.vscode/
+__init__.py
+
+# Editor/IDE-specific ignores
+.idea/
+*.swp
